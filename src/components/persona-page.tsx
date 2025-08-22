@@ -9,6 +9,7 @@ import {
   User,
   Briefcase,
   Building,
+  FileText,
 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -178,6 +179,12 @@ export function PersonaPage() {
               <a href="mailto:manush1215@gmail.com" target="_blank" rel="noopener noreferrer">
                 <Mail />
                 Email
+              </a>
+            </Button>
+            <Button asChild>
+              <a href="/Manush_Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <FileText />
+                Resume
               </a>
             </Button>
           </div>
